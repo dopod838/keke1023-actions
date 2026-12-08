@@ -2,6 +2,7 @@
 name: Build Padavan-3.4
 
 on: 
+  workflow_dispatch:
   release:
     types: [published]
   push:
